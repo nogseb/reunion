@@ -108,6 +108,7 @@ for d in DAYS:
         if a.get("link"):
             note += f'<a class="act-l" href="{a["link"][0]}">{t(a["link"][1])}</a>'
         acts.append(f'<li class="act">{tm}<div class="act-body"><p class="act-t">{t(a["txt"])}</p>{note}</div>{stc}</li>')
+    alertes = "".join(f'<p class="note note-{k}"><b>{e(lab)}</b>{t(txt)}</p>' for k, lab, txt in d.get("alertes", []))
     tip = f'<p class="note"><b>Conseil pratique</b>{t(d["tip"])}</p>' if d.get("tip") else ""
     planb = f'<p class="note note-b"><b>Si la météo est défavorable</b>{t(d["planb"])}</p>' if d.get("planb") else ""
     src = ""
@@ -125,7 +126,7 @@ for d in DAYS:
   <ul class="meta">{"".join(meta)}</ul>
   <p class="travel"><b>Trajets</b> · {t(d["travel"])}</p>
   <ol class="acts">{"".join(acts)}</ol>
-  {tip}{planb}{src}{mapbtn}
+  {alertes}{tip}{planb}{src}{mapbtn}
 </article>''')
 
 # ---------- Frise ----------
