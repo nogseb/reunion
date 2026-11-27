@@ -22,7 +22,7 @@ TAB = {
     8: [("Maison Eurêka", "j8-eureka"), ("Aapravasi Ghat", "j8-aapravasi"), ("Marché central", None), ("Caudan", None),
         ("Coucher de soleil à Flic-en-Flac", "j8-flic")],
     9: [("Île aux Cerfs en navette lente", None), ("Kayak en bonus, si mer calme", "j9-kayak"), ("Belle Mare", None),
-        ("Installation côte nord", "j8-basenord")],
+        ("Installation à Olivia", "j8-basenord")],
     10: [("Île d'Ambre en kayak de mer", "j10-ambre"), ("Pereybère", None), ("Rooftop The Cloud au coucher du soleil", "j10-cloud"),
          ("Dîner à La Rougaille Créole", None), ("Variante : îlots du nord en bateau rapide", "j10-ilots")],
     11: [("Pamplemousses", None), ("L'Aventure du Sucre", None), ("La Table du Château", "j11-table"),

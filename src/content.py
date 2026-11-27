@@ -173,16 +173,16 @@ DAYS = [
          planb="Pluie : rien à changer, l'essentiel se visite à l'abri.",
          src=["eureka", "aapra", "aapra2", "auto"], pts=["baseouest", "eureka", "aapravasi", "marche", "caudan", "flicenflac"], main="aapravasi"),
 
-    dict(n=9, date="2027-05-27", isl="maurice", title="L'île aux Cerfs, en route vers le nord",
-         place="La Gaulette, Trou d'Eau Douce, île aux Cerfs, côte nord", effort="facile", calm=False,
-         travel="La Gaulette → Trou d'Eau Douce environ 1 h 30 · Trou d'Eau Douce → base nord environ 50 min",
+    dict(n=9, date="2027-05-27", isl="maurice", title="L'île aux Cerfs, cap à l'est",
+         place="La Gaulette, Trou d'Eau Douce, île aux Cerfs, Olivia", effort="facile", calm=False,
+         travel="La Gaulette → Trou d'Eau Douce environ 1 h 30 · Belle Mare → Olivia environ 25 min",
          acts=[
              dict(t="08:30", txt="Départ de La Gaulette", note="Départ avant 9 h 30. Accès par codes, sans clés à rendre : suivre les consignes de départ d'Ayesha."),
              dict(t="10:00", txt="Navette lente pour l'île aux Cerfs", note="Bateau-taxi depuis Trou d'Eau Douce, toutes les 20 minutes environ dès 8 h 30, traversée de 20 à 30 minutes. Environ 300 à 500 roupies aller-retour par personne (6 à 9 €), sans réservation. Dernier retour vers 16 h. Selon votre guide : prendre l'une des premières navettes, s'éloigner du débarcadère et repartir en début d'après-midi ; c'est pour cela qu'elle passe un jeudi plutôt qu'un samedi."),
              dict(t="", txt="En bonus : kayak sur le lagon, si la mer est calme", note="Location sur l'île ou à Trou d'Eau Douce, prix à négocier sur place. Le plus simple : pagayer côté lagon vers la plage des Flibustiers, au sud de l'île, plus calme. La traversée en kayak depuis Trou d'Eau Douce (3 à 4 km, vent de face à l'aller) seulement par mer plate et tôt le matin, en longeant la côte, à l'écart du chenal des navettes. Gilet, sac étanche, savoir nager.", s="optionnel", id="j9-kayak"),
              dict(t="13:45", txt="Navette retour et déjeuner à Trou d'Eau Douce"),
              dict(t="15:15", txt="Arrêt à la plage de Belle Mare", note="Longue plage de la côte est, lagon calme."),
-             dict(t="16:30", txt="Route vers la base nord et installation", note="Maison pour 3 nuits, du 27 au 30 mai, à Pereybère, Grand Baie, Roches Noires ou Olivia : demandes en cours sur HomeExchange.", s="arbitrer", id="j8-basenord"),
+             dict(t="16:30", txt="Route vers Olivia et installation chez Noémie", note="Échange HomeExchange confirmé : 3 nuits, du 27 au 30 mai. Ménage et conciergerie : 120 € (6 000 roupies) en espèces à remettre à la personne qui accueille ; retirer l'argent à l'aéroport. Eau coupée en journée, réserve suffisante : lessives le soir. Paddles disponibles. Supermarché à Bel Air, à 8 min.", s="reserve", id="j8-basenord"),
          ],
          tip="Les bagages restent dans le coffre toute la journée : rien de visible dans l'habitacle. La côte est est la plus exposée aux alizés en fin mai : décider la veille au soir selon la météo, et le kayak le matin même selon l'état du lagon. Navette réglée sur place : prévoir des roupies.",
          planb="Vent fort à l'est : rejoindre directement le nord et faire Pamplemousses et L'Aventure du Sucre l'après-midi ; l'île aux Cerfs passe alors au samedi 29 si la mer s'est calmée. Lagon agité : navette seule, sans kayak.",
@@ -190,7 +190,7 @@ DAYS = [
 
     dict(n=10, date="2027-05-28", isl="maurice", title="L'île d'Ambre en kayak de mer",
          place="Bain de Rosnay, île d'Ambre, Pereybère", effort="modéré", calm=False,
-         travel="Base nord → Bain de Rosnay environ 25 min · retour vers Pereybère 25 min",
+         travel="Olivia → Bain de Rosnay environ 45 min · → Pereybère 25 min · retour de Grand Baie à Olivia environ 1 h",
          acts=[
              dict(t="08:00", txt="Départ vers Bain de Rosnay, près de Goodlands"),
              dict(t="08:30", txt="Île d'Ambre en kayak de mer, avec guide", note="Environ 3 h, dès 50 € par personne, avec Yemaya Adventures. Kayak, gilet, sac étanche et collation fournis ; heure exacte à confirmer à la réservation. Annulation souple, report ou remboursement si mauvais temps.", s="areserver", id="j10-ambre"),
@@ -207,7 +207,7 @@ DAYS = [
 
     dict(n=11, date="2027-05-29", isl="maurice", title="Sucre, jardins et château",
          place="Pamplemousses, Beau Plan, Mapou", effort="facile", calm=True,
-         travel="Base nord → Pamplemousses 20 min · → Labourdonnais 15 min",
+         travel="Olivia → Pamplemousses environ 45 min · → Labourdonnais 15 min",
          acts=[
              dict(t="08:45", txt="Jardin de Pamplemousses", note="Ouvert de 8 h 30 à 17 h 30, dernière entrée à 17 h, 300 MUR. Un guide officiel est conseillé à l'entrée. Compter au moins une heure."),
              dict(t="10:30", txt="L'Aventure du Sucre", note="Musée du sucre et de l'histoire de l'île, dégustation de plus de 30 produits incluse. Du lundi au samedi de 10 h à 16 h, fermé le dimanche, 1 200 MUR."),
@@ -221,7 +221,7 @@ DAYS = [
 
     dict(n=12, date="2027-05-30", isl="both", title="Retour à La Réunion",
          place="Cap Malheureux, côte nord, aéroport", effort="facile", calm=True,
-         travel="Base nord → aéroport 1 h à 1 h 15 par l'autoroute",
+         travel="Olivia → Cap Malheureux environ 1 h · Mont-Choisy → aéroport 1 h à 1 h 15 par l'autoroute",
          acts=[
              dict(t="", txt="Messe du dimanche à l'église au toit rouge de Cap Malheureux", note="Ouverte à tous ; votre guide conseille d'arriver 30 min avant pour se garer. Horaire à vérifier auprès de la paroisse.", s="optionnel", id="j12-messe"),
              dict(t="12:30", txt="Déjeuner au restaurant de plage voisin de l'église", note="Poisson choisi sur place et grillé au tonneau ; adresse recommandée par des amis."),
@@ -339,7 +339,7 @@ LG_ST = {"envoyee": "Demande envoyée", "acceptee": "Acceptée", "refusee": "Ref
 LG_ORDER = ["envoyee", "acceptee", "refusee", "ecartee"]
 LG_GROUPS = [
     (1, "Maison 1 · ouest et sud", "Arrivée à partir de 16 h le vendredi 21 mai, départ avant 9 h 30 le jeudi 27 mai."),
-    (2, "Maison 2 · nord et est", "Départ le dimanche 30 mai ; vol à 18 h 20, départ tardif demandé."),
+    (2, "Maison 2 · nord et est", "Confirmée chez Noémie, à Olivia, du jeudi 27 au dimanche 30 mai ; départ en début d'après-midi demandé pour le vol."),
 ]
 LOGEMENTS = [
     dict(id="lg-ayesha", g=1, hote="Ayesha", lieu="La Gaulette", debut="2027-05-21", fin="2027-05-27", s="acceptee",
@@ -357,18 +357,18 @@ LOGEMENTS = [
     dict(id="lg-melanie", g=1, hote="Melanie", lieu="Pointe d'Esny", debut="2027-05-21", fin="2027-05-26", s="ecartee",
          url="https://www.homeexchange.fr/homes/view/3239196",
          note="Écartée : logement confirmé à La Gaulette, demande à retirer sur HomeExchange. Message en anglais. Maison de week-end avec piscine, près de Blue Bay ; environ 1 h de route vers le Morne et Chamarel."),
-    dict(id="lg-rochesnoires", g=2, hote="Raphaele et Christophe", lieu="Roches Noires", debut="2027-05-27", fin="2027-05-30", s="envoyee",
+    dict(id="lg-rochesnoires", g=2, hote="Raphaele et Christophe", lieu="Roches Noires", debut="2027-05-27", fin="2027-05-30", s="ecartee",
          url="https://www.homeexchange.fr/homes/view/2875135",
-         note="Dates à décaler : du 27 au 30 mai (3 nuits), à signaler à l'hôte. Bord de mer, 4 chambres. Modalités de la cuisinière et femme de ménage demandées. Île d'Ambre à un quart d'heure."),
-    dict(id="lg-brigitte", g=2, hote="Brigitte", lieu="Grand Baie (Mont Choisy)", debut="2027-05-27", fin="2027-05-30", s="envoyee",
+         note="Écartée : maison 2 confirmée chez Noémie, à Olivia ; demande à retirer sur HomeExchange si ce n'est pas déjà fait. Bord de mer, 4 chambres. Modalités de la cuisinière et femme de ménage demandées. Île d'Ambre à un quart d'heure."),
+    dict(id="lg-brigitte", g=2, hote="Brigitte", lieu="Grand Baie (Mont Choisy)", debut="2027-05-27", fin="2027-05-30", s="ecartee",
          url="https://www.homeexchange.fr/homes/view/1732981",
-         note="Dates à décaler : du 27 au 30 mai (3 nuits), à signaler à l'hôte. 3 chambres avec salle de bain, ménage 150 €. GuestPoints sans doute élevés."),
-    dict(id="lg-tiparadis", g=2, hote="Elodie et Nicolas (Ti Paradis)", lieu="Pereybère", debut="2027-05-27", fin="2027-05-30", s="envoyee",
+         note="Écartée : maison 2 confirmée chez Noémie, à Olivia ; demande à retirer sur HomeExchange si ce n'est pas déjà fait. 3 chambres avec salle de bain, ménage 150 €. GuestPoints sans doute élevés."),
+    dict(id="lg-tiparadis", g=2, hote="Elodie et Nicolas (Ti Paradis)", lieu="Pereybère", debut="2027-05-27", fin="2027-05-30", s="ecartee",
          url="https://www.homeexchange.fr/homes/view/3095604",
-         note="Appartement face à la plage, accès direct au lagon, rooftop privé. Une chambre derrière une verrière et un canapé convertible dans le séjour (4 couchages annoncés) : une seule vraie chambre pour deux couples. Restaurants et commerces à pied, Grand Baie à quelques minutes ; idéal pour le programme du nord. Frais de ménage à demander."),
-    dict(id="lg-noemie", g=2, hote="Noémie", lieu="Olivia (Flacq), dans l'est", debut="2027-05-27", fin="2027-05-30", s="envoyee",
+         note="Écartée : maison 2 confirmée chez Noémie, à Olivia ; demande à retirer sur HomeExchange si ce n'est pas déjà fait. Appartement face à la plage, accès direct au lagon, rooftop privé. Une chambre derrière une verrière et un canapé convertible dans le séjour (4 couchages annoncés) : une seule vraie chambre pour deux couples. Restaurants et commerces à pied, Grand Baie à quelques minutes ; idéal pour le programme du nord. Frais de ménage à demander."),
+    dict(id="lg-noemie", g=2, hote="Noémie", lieu="Olivia (Flacq), dans l'est", debut="2027-05-27", fin="2027-05-30", s="acceptee",
          url="https://www.homeexchange.fr/homes/view/2197387",
-         note="Pré-approuvée le 19 octobre 2026 : à valider avant le 23 octobre. Villa 2 chambres avec lits doubles, jardin clos, parking fermé, wifi, lave-linge. Ménage et conciergerie : 120 € (6 000 roupies) en espèces à l'arrivée. Pas en bord de mer : plages à 15 min, supermarché à Bel Air à 8 min ; île aux Cerfs toute proche, sites du nord plus loin. Eau coupée en journée, réserve suffisante : lessives le soir. Paddles disponibles, prévoir des sangles de toit. Non-fumeur."),
+         note="Échange confirmé par Noémie : 3 nuits contre GuestPoints. Villa 2 chambres avec lits doubles, jardin clos, parking fermé, wifi, lave-linge. Ménage et conciergerie : 120 € (6 000 roupies) en espèces à l'arrivée. Pas en bord de mer : plages à 15 min, supermarché à Bel Air à 8 min ; île aux Cerfs toute proche, sites du nord plus loin. Eau coupée en journée, réserve suffisante : lessives le soir. Paddles disponibles, prévoir des sangles de toit. Non-fumeur."),
     dict(id="lg-anahita", g=2, hote="Anahita (resort de golf)", lieu="Beau Champ", debut="", fin="", s="ecartee",
          url="https://www.homeexchange.fr/homes/view/2689240",
          note="Écartée : 8 nuits minimum, services en sus d'environ 50 € par jour."),
