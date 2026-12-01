@@ -6,7 +6,7 @@ Ce ne sont pas des devis pour mai 2027."""
 RELEVE = "19 octobre 2026"
 
 HYPOTHESES = [
-    "Prise à l'aéroport le vendredi 21 mai vers 11 h 30, retour le dimanche 30 mai vers 16 h 30 : 9 jours et 5 heures, donc 10 jours facturés chez presque tous les loueurs.",
+    "Prise à l'aéroport le vendredi 21 mai vers 12 h 30, retour le dimanche 30 mai vers 15 h 15 : 9 jours et 2 h 45, donc 10 jours facturés chez presque tous les loueurs.",
     "Quatre adultes avec des sacs souples, les grosses valises restant à La Réunion : une berline ou un SUV compact suffit. Les minis (i10, Picanto) sont trop justes.",
     "Mai est un mois creux : DiscoverCars l'affiche autour de 27 $ par jour pour une économique.",
 ]
@@ -56,9 +56,9 @@ A_CONFIRMER = [
     "Tolérance sur l'heure de retour",
 ]
 
-VOLS = ("Horaires Air Mauritius relevés en octobre 2026, à revérifier pour mai 2027 : de La Réunion vers Maurice à 7 h 00, 10 h 10 et 18 h 00 ; "
-        "de Maurice vers La Réunion à 8 h 40 et 15 h 25. Avec le retour de 15 h 25, la voiture serait rendue vers 13 h : on perd le dimanche après-midi, "
-        "mais avec une petite tolérance du loueur, la location peut passer à 9 jours au lieu de 10. Le vol de 10 h 10 à l'aller garde le programme du 21 mai intact.")
+VOLS = ("Vols réservés chez Air Austral : aller UU104 le vendredi 21 mai, de 11 h 10 à 11 h 55 ; retour UU107 le dimanche 30 mai, "
+        "de 17 h 15 à 18 h 00, fin de l'enregistrement à 16 h 30. La voiture se prend vers 12 h 30 et se rend vers 15 h 15. "
+        "Pour ne payer que 9 jours, il faudrait la rendre avant 12 h 30 : demandez au loueur sa tolérance sur l'heure de retour.")
 
 SOURCES = [
     ("Location de voiture à Maurice — DiscoverCars", "https://www.discovercars.com/en/mauritius"),
@@ -70,6 +70,5 @@ SOURCES = [
     ("Avis, aéroport de Maurice", "https://www.avis.com/fr/locations/af/mu/plaisance/mru"),
     ("Mauritius airport car rental guide — The Traveler (août 2026)", "https://www.thetraveler.org/mauritius-airport-car-rental-guide-insurance-deposits/"),
     ("Avis clients Maki Car Rental — Trustpilot", "https://pt.trustpilot.com/review/www.maki-car-rental.com"),
-    ("Vols MK249, MK209, MK208 — FlightStats", "https://www.flightstats.com/v2/flight-tracker/MK/209"),
-    ("Taux EUR/MUR — CurrencyConvert", "https://currencyconvert.online/eur/mur"),
+        ("Taux EUR/MUR — CurrencyConvert", "https://currencyconvert.online/eur/mur"),
 ]
