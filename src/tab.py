@@ -27,7 +27,7 @@ TAB = {
          ("Dîner à Grand Baie ou près d'Olivia", "j10-diner"), ("Variante : îlots du nord en bateau rapide", "j10-ilots")],
     11: [("Pamplemousses", None), ("L'Aventure du Sucre", None), ("La Table du Château", "j11-table"),
          ("Château de Labourdonnais", None), ("Dîner d'adieu : Grand Baie ou près d'Olivia", "j11-adieu")],
-    12: [("Messe à Cap Malheureux", "j12-messe"), ("Poisson grillé et Mont-Choisy", None), ("Vol vers La Réunion", "j12-vol")],
+    12: [("Mont-Choisy", None), ("Messe à Cap Malheureux", "j12-messe"), ("Poisson grillé à Cap Malheureux", None), ("Vol vers La Réunion", "j12-vol")],
     13: [("Pont de la Rivière de l'Est", None), ("Tunnel de lave 2004, visite découverte", "j13-tunnel"), ("Vanille au Tremblet", "j13-vanille"),
          ("Cap Méchant", None), ("Jardin des Parfums et des Épices", "j13-epices"), ("Cascade de Grand Galet", None)],
     14: [("Parapente", "j14-parapente"), ("Jardin de Mascarin", None), ("Gouffre de l'Étang-Salé", None),

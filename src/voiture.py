@@ -6,7 +6,7 @@ Ce ne sont pas des devis pour mai 2027."""
 RELEVE = "19 octobre 2026"
 
 HYPOTHESES = [
-    "Prise à l'aéroport le vendredi 21 mai vers 12 h 30, retour le dimanche 30 mai vers 15 h 15 : 9 jours et 2 h 45, donc 10 jours facturés chez presque tous les loueurs.",
+    "Réservé : prise à l'aéroport le vendredi 21 mai à 14 h, retour le dimanche 30 mai à 14 h, soit exactement 9 jours facturés au lieu de 10.",
     "Quatre adultes avec des sacs souples, les grosses valises restant à La Réunion : une berline ou un SUV compact suffit. Les minis (i10, Picanto) sont trop justes.",
     "Mai est un mois creux : DiscoverCars l'affiche autour de 27 $ par jour pour une économique.",
 ]
@@ -20,10 +20,12 @@ CHIFFRES = [
 
 # loueur, type, véhicule, prix par jour, total 10 jours, par personne, note, recommandé
 OFFRES = [
+    ("Autounion, via Rentalcars", "Réservé", "Toyota Corolla Axio ou similaire, berline, boîte manuelle", "≈ 40 €", "357,21 € (9 jours)", "≈ 89 €",
+     "Payé le 1ᵉʳ décembre 2026, annulation gratuite jusqu'à 48 h avant. Comptoir 11 du bâtiment des loueurs. Franchise de 488 €, caution d'environ 25 000 roupies, conducteur supplémentaire 63 € chacun. Note clients 8,3 sur 10, plus de 1 000 avis.", True),
     ("Maki", "Local", "Nissan Almera, berline", "≈ 29 €", "≈ 290 €", "≈ 73 €",
-     "Assurance tous risques, kilométrage illimité, 2ᵉ conducteur, GPS et livraison inclus. Franchise et caution non publiées.", True),
+     "Assurance tous risques, kilométrage illimité, 2ᵉ conducteur, GPS et livraison inclus. Franchise et caution non publiées.", False),
     ("Maki", "Local", "Suzuki Fronx ou Vitara Brezza, SUV compact", "≈ 37 €", "≈ 375 €", "≈ 94 €",
-     "Mêmes inclusions. Trustpilot 4 sur 5 (230 avis), quelques litiges sur la caution ou un modèle différent.", True),
+     "Mêmes inclusions. Trustpilot 4 sur 5 (230 avis), quelques litiges sur la caution ou un modèle différent.", False),
     ("Liberta", "Local", "VW Virtus, berline", "2 000 Rs (≈ 38 €)", "≈ 380 €", "≈ 94 €",
      "Conditions d'assurance et caution non publiées.", False),
     ("Liberta", "Local", "Toyota Corolla Touring, break", "2 400 Rs (≈ 45 €)", "≈ 450 €", "≈ 113 €",
@@ -44,21 +46,22 @@ ASSURANCE = [
     "Certaines cartes bancaires haut de gamme couvrent la franchise d'une location payée avec elles : à vérifier avant de racheter la franchise chez le loueur.",
 ]
 
-RECO = ("Un loueur local qui inclut l'assurance tous risques et le second conducteur, avec remise des clés à l'aéroport, "
-        "en berline ou SUV compact. Maki est le mieux documenté ; Liberta est l'alternative pour le break Corolla et son grand coffre. Ayesha doit nous transmettre le contact d'un loueur de confiance : à comparer à ces repères.")
+RECO = ("Réservé chez Autounion, via Rentalcars, sans leur « protection complète » : la franchise est couverte par la carte Visa Ultim "
+        "qui a payé la location et les billets d'avion, à condition d'inscrire tous les conducteurs sur le contrat. "
+        "Les devis de Maki et du loueur conseillé par Ayesha restent à comparer : annulation gratuite jusqu'à 48 h avant la prise en charge.")
 
 A_CONFIRMER = [
-    "Montant de la franchise et exclusions (pneus, vitres, dessous de caisse)",
-    "Montant de la caution et type de carte accepté",
-    "Remise des clés à l'aéroport et son éventuel coût",
-    "Second conducteur inclus",
+    "Carte portant la mention CREDIT, au nom du conducteur principal, pour la caution (Visa Ultim passée en débit différé)",
+    "Tous les conducteurs inscrits sur le contrat, 63 € chacun",
+    "Montant de la franchise (488 €) écrit sur le contrat",
+    "État des lieux contradictoire avec photos, à la prise en charge et au retour",
+    "Responsabilité civile incluse dans la location : la carte ne la couvre pas",
     "Carburant : plein rendu plein",
-    "Tolérance sur l'heure de retour",
 ]
 
 VOLS = ("Vols réservés chez Air Austral : aller UU104 le vendredi 21 mai, de 11 h 10 à 11 h 55 ; retour UU107 le dimanche 30 mai, "
-        "de 17 h 15 à 18 h 00, fin de l'enregistrement à 16 h 30. La voiture se prend vers 12 h 30 et se rend vers 15 h 15. "
-        "Pour ne payer que 9 jours, il faudrait la rendre avant 12 h 30 : demandez au loueur sa tolérance sur l'heure de retour.")
+        "de 17 h 15 à 18 h 00, fin de l'enregistrement à 16 h 30. La voiture se prend à 14 h et se rend à 14 h : "
+        "un peu d'attente à l'aéroport à l'aller comme au retour, contre 9 jours facturés au lieu de 10.")
 
 SOURCES = [
     ("Location de voiture à Maurice — DiscoverCars", "https://www.discovercars.com/en/mauritius"),
